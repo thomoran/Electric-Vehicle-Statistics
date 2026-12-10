@@ -36,7 +36,7 @@ It includes 22 columns covering various vehicle characteristics and performance 
 
 The dataset provides a comprehensive collection of vehicle specifications that allows for comparisons across manufacturers, models, and vehicle categories.
 
-**Data Source:** Kaggle – Electric Vehicle Specifications Dataset (2025).
+**Data Source:** [Kaggle – Electric Vehicle Specifications Dataset (2025)](https://www.kaggle.com/datasets/urvishahir/electric-vehicle-specifications-dataset-2025)
 
 ## Business Questions and Use Cases
 
